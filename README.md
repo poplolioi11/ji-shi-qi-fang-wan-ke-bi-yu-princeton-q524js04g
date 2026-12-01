@@ -15,6 +15,6 @@ Wan ke bi yu is a late Ming medical compendium compiled by Shen Yingyang and rev
 | [讀者須知](NOTES.md)、[方法](METHODS.md)、[權利](RIGHTS.md) | 掌握來源、讀法與覆核範圍 |
 | [引用](CITATION.cff)、[檔案完整性清單](SHA256SUMS) | 引用並核對固定版本 |
 
-整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24733130](https://doi.org/10.5281/zenodo.24733130)。
+整理者為曲宸宇（Chen-Yu Chu，ORCID 0009-0003-9738-6914）。固定封存為 [DOI 10.5281/zenodo.24733312](https://doi.org/10.5281/zenodo.24733312)。
 
 [館方目錄](https://catalog.princeton.edu/catalog/9939853053506421) · [館方 IIIF 分冊總目](https://figgy.princeton.edu/concern/scanned_resources/35efc441-fec2-46fc-b203-bfed2f86393a/manifest)

@@ -2,8 +2,8 @@
   "title": "新刊明醫秘傳濟世奇方萬疴必愈（普林斯頓大學東亞圖書館 TC116/2780）",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24733130",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733312",
+  "version": "0.1.1",
   "historical_author": "沈應暘（Shen Yingyang）編集、何爌（He Kuang）參訂",
   "historical_editor": null,
   "publication_date": "2026-12-02",
@@ -54085,7 +54085,7 @@
             {
               "id": "L02",
               "kind": "heading",
-              "text": "升陽除濕湯#「頭胃」首字或「脾」",
+              "text": "升陽除濕湯",
               "marks": [
                 {
                   "after": 5,
@@ -54104,7 +54104,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「頭胃」首字或「脾」"
+                }
+              ]
             },
             {
               "id": "L03",
@@ -55503,7 +55508,7 @@
             {
               "id": "L05",
               "kind": "body",
-              "text": "右剉一劑生薑三片長流水和嬌泥澄清二鍾煎至一鍾徐徐溫#「嬌」或「橋」",
+              "text": "右剉一劑生薑三片長流水和嬌泥澄清二鍾煎至一鍾徐徐溫",
               "marks": [
                 {
                   "after": 4,
@@ -55538,7 +55543,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「嬌」或「橋」"
+                }
+              ]
             },
             {
               "id": "L06",
@@ -55730,7 +55740,7 @@
             {
               "id": "R02",
               "kind": "body",
-              "text": "攪混澄清取一鍾牛薑三片棗一枚煎七分稍冷服另煎陳倉米#「牛薑」疑「生薑」",
+              "text": "攪混澄清取一鍾牛薑三片棗一枚煎七分稍冷服另煎陳倉米",
               "marks": [
                 {
                   "after": 7,
@@ -55757,7 +55767,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「牛薑」疑「生薑」"
+                }
+              ]
             },
             {
               "id": "R03",
@@ -56107,7 +56122,7 @@
             {
               "id": "L05",
               "kind": "body",
-              "text": "川椒雨前細茶桑皮末飛羅麵#「𦕨」字待查",
+              "text": "川椒雨前細茶桑皮末飛羅麵",
               "marks": [
                 {
                   "after": 2,
@@ -56134,7 +56149,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「𦕨」字待查"
+                }
+              ]
             },
             {
               "id": "L06",
@@ -56226,7 +56246,7 @@
             {
               "id": "L10",
               "kind": "body",
-              "text": "一肺常惡心嘔吐清水胃作痛得食則止餓則甚者此胃中有蜊也#「肺」「蜊」待查",
+              "text": "一肺常惡心嘔吐清水胃作痛得食則止餓則甚者此胃中有蜊也",
               "marks": [
                 {
                   "after": 5,
@@ -56277,7 +56297,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「肺」「蜊」待查"
+                }
+              ]
             },
             {
               "id": "L11",
@@ -57574,7 +57599,7 @@
             {
               "id": "L04",
               "kind": "body",
-              "text": "庶使病邪漸退其症自安慎不可驟用香燥通行之藥倖□暫好復#「倖」下字有深黑紙損",
+              "text": "庶使病邪漸退其症自安慎不可驟用香燥通行之藥倖□暫好復",
               "marks": [
                 {
                   "after": 6,
@@ -57613,6 +57638,10 @@
                 {
                   "after": 22,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「倖」下字有深黑紙損"
                 }
               ]
             },
@@ -57672,7 +57701,7 @@
             {
               "id": "L06",
               "kind": "body",
-              "text": "不足也夫而弱氣不足也浮緩者生沉濇者死#「夫」待查",
+              "text": "不足也夫而弱氣不足也浮緩者生沉濇者死",
               "marks": [
                 {
                   "after": 3,
@@ -57715,7 +57744,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「夫」待查"
+                }
+              ]
             },
             {
               "id": "L07",
@@ -58752,7 +58786,7 @@
             {
               "id": "R09",
               "kind": "heading",
-              "text": "木香順氣丸#「脊」疑「背」或「胃」",
+              "text": "木香順氣丸",
               "marks": [
                 {
                   "after": 5,
@@ -58771,7 +58805,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「脊」疑「背」或「胃」"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -59265,7 +59304,7 @@
             {
               "id": "R05",
               "kind": "body",
-              "text": "乳爲上策但不可以人乳代之葢人乳內有飲食煎斃之火也#「斃」字待查",
+              "text": "乳爲上策但不可以人乳代之葢人乳內有飲食煎斃之火也",
               "marks": [
                 {
                   "after": 4,
@@ -59292,7 +59331,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「斃」字待查"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -59690,7 +59734,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "作之症也脉其脉而緩者易治弦結而按之不起者難治或結或促#「脉其」首字或「診」",
+              "text": "作之症也脉其脉而緩者易治弦結而按之不起者難治或結或促",
               "marks": [
                 {
                   "after": 4,
@@ -59717,7 +59761,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「脉其」首字或「診」"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -59845,7 +59894,7 @@
             {
               "id": "R01",
               "kind": "heading",
-              "text": "半夏生薑湯#「飽」或「飢」",
+              "text": "半夏生薑湯",
               "marks": [
                 {
                   "after": 5,
@@ -59864,7 +59913,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「飽」或「飢」"
+                }
+              ]
             },
             {
               "id": "R02",
@@ -61588,7 +61642,7 @@
             {
               "id": "L06",
               "kind": "body",
-              "text": "火之患治法當健脾行濕狀其本源又當節慾無有不安者也脉其#「狀」或「杜」；「脉其」首或「診」",
+              "text": "火之患治法當健脾行濕狀其本源又當節慾無有不安者也脉其",
               "marks": [
                 {
                   "after": 3,
@@ -61623,7 +61677,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「狀」或「杜」；「脉其」首或「診」"
+                }
+              ]
             },
             {
               "id": "L07",
@@ -62074,7 +62133,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "伯所以論諸病皆生于氣遂有九氣不同□說氣本一也因有所觸#「說」上有磨補",
+              "text": "伯所以論諸病皆生于氣遂有九氣不同□說氣本一也因有所觸",
               "marks": [
                 {
                   "after": 6,
@@ -62113,6 +62172,10 @@
                 {
                   "after": 16,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「說」上有磨補"
                 }
               ]
             },
@@ -64261,7 +64324,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "而爲痞者視其得病之源施以治法無弗效矣脉其脉胸痞脉滑乃#「脉其」首字或「診」",
+              "text": "而爲痞者視其得病之源施以治法無弗效矣脉其脉胸痞脉滑乃",
               "marks": [
                 {
                   "after": 4,
@@ -64312,7 +64375,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「脉其」首字或「診」"
+                }
+              ]
             },
             {
               "id": "L04",
@@ -64955,7 +65023,7 @@
             {
               "id": "L06",
               "kind": "heading",
-              "text": "丹溪枳术丸丹溪古方#「丹溪」二字墨刷漫淡",
+              "text": "丹溪枳术丸丹溪古方",
               "marks": [
                 {
                   "after": 9,
@@ -64974,7 +65042,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「丹溪」二字墨刷漫淡"
+                }
+              ]
             },
             {
               "id": "L07",
@@ -65206,7 +65279,7 @@
             {
               "id": "R03",
               "kind": "body",
-              "text": "降燥飲用蒼术香附行氣如瘦人自覺腹中窄狹乃是濕熱熏蒸#「自覺」覺下白色紙補及墨漫",
+              "text": "降燥飲用蒼术香附行氣如瘦人自覺腹中窄狹乃是濕熱熏蒸",
               "marks": [
                 {
                   "after": 1,
@@ -65241,7 +65314,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「自覺」覺下白色紙補及墨漫"
+                }
+              ]
             },
             {
               "id": "R04",
@@ -66007,7 +66085,7 @@
             {
               "id": "R03",
               "kind": "body",
-              "text": "日卽反自求死亡追悔何及隨症順時加减調攝豈不羙哉脉其脉#「脉其」首字或「診」",
+              "text": "日卽反自求死亡追悔何及隨症順時加减調攝豈不羙哉脉其脉",
               "marks": [
                 {
                   "after": 3,
@@ -66050,7 +66128,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「脉其」首字或「診」"
+                }
+              ]
             },
             {
               "id": "R04",
@@ -67134,7 +67217,7 @@
             {
               "id": "R05",
               "kind": "body",
-              "text": "大黃桃仁雞屎體#「體」有疑",
+              "text": "大黃桃仁雞屎體",
               "marks": [
                 {
                   "after": 4,
@@ -67161,7 +67244,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「體」有疑"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -69752,7 +69840,7 @@
             {
               "id": "L08",
               "kind": "body",
-              "text": "一凡行去死血積塊之後須當大補瓦瓏子卽醉蚶殼醋淬火煅#「瓏」疑「壟」",
+              "text": "一凡行去死血積塊之後須當大補瓦瓏子卽醉蚶殼醋淬火煅",
               "marks": [
                 {
                   "after": 10,
@@ -69795,7 +69883,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「瓏」疑「壟」"
+                }
+              ]
             },
             {
               "id": "L09",
@@ -70759,7 +70852,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "當歸頭蒼术青皮莪术鐵孕粉三稜#「鐵孕」待查",
+              "text": "當歸頭蒼术青皮莪术鐵孕粉三稜",
               "marks": [
                 {
                   "after": 5,
@@ -70786,12 +70879,17 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「鐵孕」待查"
+                }
+              ]
             },
             {
               "id": "L04",
               "kind": "body",
-              "text": "木棒蛇含石#「棒」字待查",
+              "text": "木棒蛇含石",
               "marks": [
                 {
                   "after": 2,
@@ -70818,7 +70916,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「棒」字待查"
+                }
+              ]
             },
             {
               "id": "L05",
@@ -71828,7 +71931,7 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "利故使濕熱拂鬱內甚如會醬然皆令發黃也先宜製茵陳五苓#「會」待查",
+              "text": "利故使濕熱拂鬱內甚如會醬然皆令發黃也先宜製茵陳五苓",
               "marks": [
                 {
                   "after": 1,
@@ -71863,7 +71966,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「會」待查"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -72809,7 +72917,7 @@
             {
               "id": "L10",
               "kind": "heading",
-              "text": "又方取田螺不拘多少搗碎連殼以熱酒沖入盞解日進一二次#「盞解」疑「盞飲」",
+              "text": "又方取田螺不拘多少搗碎連殼以熱酒沖入盞解日進一二次",
               "marks": [
                 {
                   "after": 9,
@@ -72836,7 +72944,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「盞解」疑「盞飲」"
+                }
+              ]
             },
             {
               "id": "L11",
@@ -75096,7 +75209,7 @@
             {
               "id": "L06",
               "kind": "body",
-              "text": "房勞一切腥氣油膩煎炒炙燂等物#「燂」字待查",
+              "text": "房勞一切腥氣油膩煎炒炙燂等物",
               "marks": [
                 {
                   "after": 2,
@@ -75115,7 +75228,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「燂」字待查"
+                }
+              ]
             },
             {
               "id": "L07",
@@ -75360,7 +75478,7 @@
             {
               "id": "R02",
               "kind": "body",
-              "text": "人于腠理若非針灸决不能愈其餘之症亦有灸藥兼施而愈者上#「人」或「入」",
+              "text": "人于腠理若非針灸决不能愈其餘之症亦有灸藥兼施而愈者上",
               "marks": [
                 {
                   "after": 4,
@@ -75403,7 +75521,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「人」或「入」"
+                }
+              ]
             },
             {
               "id": "R03",
@@ -76695,7 +76818,7 @@
             {
               "id": "L02",
               "kind": "body",
-              "text": "大觀一穴〔略錄〕手足三陽督脉之會療五勞七傷瘟瘧#「觀」疑「椎」，原刻近「觀」",
+              "text": "大觀一穴〔略錄〕手足三陽督脉之會療五勞七傷瘟瘧",
               "marks": [
                 {
                   "after": 4,
@@ -76738,7 +76861,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「觀」疑「椎」，原刻近「觀」"
+                }
+              ],
               "restricted": {
                 "offset": 4,
                 "marker": "〔略錄〕",
@@ -81206,7 +81334,7 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "離宮膝腸針難下#「腸」疑「肋」",
+              "text": "離宮膝腸針難下",
               "marks": [
                 {
                   "after": 7,
@@ -81217,7 +81345,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「腸」疑「肋」"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -136923,18 +137056,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「胳」候選",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「胳」候選。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -138199,18 +138328,14 @@
             {
               "id": "L11",
               "kind": "body",
-              "text": "#本面上欄舊破和小字脫落",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 12,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "本面上欄舊破和小字脫落。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -138885,18 +139010,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「起」以下數字或異形；「微」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 17,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「起」以下數字或異形；「微」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -140223,18 +140344,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「香薷」有待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「香薷」有待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -140482,18 +140599,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「餉」形待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「餉」形待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -141039,18 +141152,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#末欄上部闕",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "末欄上部闕。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -141573,18 +141682,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#左緣欄首墨污",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "左緣欄首墨污。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -146423,18 +146528,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「搥搥」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「搥搥」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -146618,18 +146719,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「海昆布」及「猪臘子」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 13,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「海昆布」及「猪臘子」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -146944,18 +147041,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「熱散」「胡桃」候選",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 11,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「熱散」「胡桃」候選。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -147125,18 +147218,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「黃翹」照底本字形",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「黃翹」照底本字形。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -147927,18 +148016,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「攸」與「硬哽」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「攸」與「硬哽」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -149381,7 +149466,7 @@
             {
               "id": "L10",
               "kind": "body",
-              "text": "屬心心熱則攀睛努肉眼有五輪外應五行木火土金水也內應五#攀字待核",
+              "text": "屬心心熱則攀睛努肉眼有五輪外應五行木火土金水也內應五",
               "marks": [
                 {
                   "after": 2,
@@ -149424,7 +149509,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "攀字待核"
+                }
+              ]
             },
             {
               "id": "L11",
@@ -149677,7 +149767,7 @@
             {
               "id": "R10",
               "kind": "body",
-              "text": "右剉一劑水煎食後服生翳障加白蒺藜胞紅腫如桃倍加#生字待核",
+              "text": "右剉一劑水煎食後服生翳障加白蒺藜胞紅腫如桃倍加",
               "marks": [
                 {
                   "after": 4,
@@ -149736,7 +149826,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "生字待核"
+                }
+              ]
             }
           ],
           "observations": [
@@ -150166,7 +150261,7 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "花粉#蘇字待核",
+              "text": "花粉",
               "marks": [
                 {
                   "after": 2,
@@ -150177,7 +150272,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "蘇字待核"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -151128,7 +151228,7 @@
             {
               "id": "R05",
               "kind": "body",
-              "text": "生地熟地天門冬麥門冬石棗蒼术#石棗字樣暫讀",
+              "text": "生地熟地天門冬麥門冬石棗蒼术",
               "marks": [
                 {
                   "after": 7,
@@ -151163,7 +151263,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "石棗字樣暫讀"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -151690,7 +151795,7 @@
             {
               "id": "R09",
               "kind": "body",
-              "text": "白茯苓枸杞子菟絲子當歸青鹽#十斤依圖，有待釐清",
+              "text": "白茯苓枸杞子菟絲子當歸青鹽",
               "marks": [
                 {
                   "after": 3,
@@ -151733,7 +151838,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "十斤依圖，有待釐清"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -152064,7 +152174,7 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "神效若入八寶散在內卽#欄間語意截斷，照圖",
+              "text": "神效若入八寶散在內卽",
               "marks": [
                 {
                   "after": 2,
@@ -152083,7 +152193,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "欄間語意截斷，照圖"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -152467,7 +152582,7 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "聖經云齒者腎之標骨之餘也乃足陽明胃經之脈貫絡于齒上齦#首字漫漶",
+              "text": "聖經云齒者腎之標骨之餘也乃足陽明胃經之脈貫絡于齒上齦",
               "marks": [
                 {
                   "after": 3,
@@ -152510,7 +152625,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字漫漶"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -152691,7 +152811,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "而數腸胃有熱牙痛搖落尺脈洪大而數相火炎上腎虛故也醫者#首二字疑衍或擦版",
+              "text": "而數腸胃有熱牙痛搖落尺脈洪大而數相火炎上腎虛故也醫者",
               "marks": [
                 {
                   "after": 2,
@@ -152742,7 +152862,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首二字疑衍或擦版"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -153038,9 +153163,14 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "知母黃栢薄荷蒺藜#母字蟲損，依可見筆畫暫讀",
+              "text": "知母黃栢薄荷蒺藜",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "母字蟲損，依可見筆畫暫讀"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -153418,7 +153548,7 @@
             {
               "id": "L01",
               "kind": "heading",
-              "text": "神應擦牙固齒散#仆後一字待核",
+              "text": "神應擦牙固齒散",
               "marks": [
                 {
                   "after": 7,
@@ -153429,7 +153559,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "仆後一字待核"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -153639,7 +153774,7 @@
             {
               "id": "R04",
               "kind": "heading",
-              "text": "一方#下方兩字待核",
+              "text": "一方",
               "marks": [
                 {
                   "after": 2,
@@ -153650,7 +153785,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "下方兩字待核"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -154227,7 +154367,7 @@
             {
               "id": "R04",
               "kind": "body",
-              "text": "大便燥小便赤加大黃芒硝木通朱苓澤瀉#朱依原刻暫讀",
+              "text": "大便燥小便赤加大黃芒硝木通朱苓澤瀉",
               "marks": [
                 {
                   "after": 0,
@@ -154262,7 +154402,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "朱依原刻暫讀"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -154973,7 +155118,7 @@
             {
               "id": "L08",
               "kind": "body",
-              "text": "收人#末字疑入",
+              "text": "收人",
               "marks": [
                 {
                   "after": 2,
@@ -154984,7 +155129,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末字疑入"
+                }
+              ]
             },
             {
               "id": "L09",
@@ -157151,7 +157301,7 @@
             {
               "id": "R04",
               "kind": "body",
-              "text": "是其驗也須日上行之方能見效#日上方局部模糊",
+              "text": "是其驗也須日上行之方能見效",
               "marks": [
                 {
                   "after": 4,
@@ -157170,7 +157320,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "日上方局部模糊"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -157638,7 +157793,7 @@
             {
               "id": "R09",
               "kind": "body",
-              "text": "川芎升麻甘葛白芷白芍蒼术#二錢分的分字疑衍",
+              "text": "川芎升麻甘葛白芷白芍蒼术",
               "marks": [
                 {
                   "after": 6,
@@ -157657,7 +157812,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "二錢分的分字疑衍"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -157974,9 +158134,14 @@
             {
               "id": "R06",
               "kind": "heading",
-              "text": "苦參丸治肺風皮膚瘡痒或生癮疹飛翻以致遍身無所不到痒#飛翻兩字待核",
+              "text": "苦參丸治肺風皮膚瘡痒或生癮疹飛翻以致遍身無所不到痒",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "飛翻兩字待核"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -159472,7 +159637,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "刺此予之自兒驗過者不可忽焉#自兒原刻待核",
+              "text": "刺此予之自兒驗過者不可忽焉",
               "marks": [
                 {
                   "after": 1,
@@ -159499,7 +159664,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "自兒原刻待核"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -159743,7 +159913,7 @@
             {
               "id": "L05",
               "kind": "heading",
-              "text": "神仙不換金膏#首條喘急後二字寒濕後幾字待核",
+              "text": "神仙不換金膏",
               "marks": [
                 {
                   "after": 6,
@@ -159752,17 +159922,14 @@
                   "position": "below",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 14,
-                  "kind": "source-stop",
-                  "form": "墨斜點",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首條喘急後二字、寒濕後幾字待核"
+                }
+              ]
             },
             {
               "id": "L06",
@@ -160503,7 +160670,7 @@
             {
               "id": "R08",
               "kind": "body",
-              "text": "毒癰瘡𤻘瘡楊梅頑瘡跌打損傷痞塊〔略錄〕#𤻘暫讀",
+              "text": "毒癰瘡𤻘瘡楊梅頑瘡跌打損傷痞塊〔略錄〕",
               "marks": [
                 {
                   "after": 15,
@@ -160514,7 +160681,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": [],
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "𤻘暫讀"
+                }
+              ],
               "restricted": {
                 "offset": 15,
                 "marker": "〔略錄〕",
@@ -160609,7 +160781,7 @@
             {
               "id": "L05",
               "kind": "heading",
-              "text": "神妙五枝膏#曾字待核",
+              "text": "神妙五枝膏",
               "marks": [
                 {
                   "after": 5,
@@ -160620,7 +160792,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "曾字待核"
+                }
+              ]
             },
             {
               "id": "L06",
@@ -160958,7 +161135,7 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "#密排首欄，謁字待核",
+              "text": "",
               "marks": [
                 {
                   "after": 0,
@@ -160977,7 +161154,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "密排首欄，謁字待核"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -161006,7 +161188,7 @@
             {
               "id": "L03",
               "kind": "body",
-              "text": "#驚異兩字待核",
+              "text": "",
               "marks": [
                 {
                   "after": 0,
@@ -161025,7 +161207,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "驚異兩字待核"
+                }
+              ]
             },
             {
               "id": "L04",
@@ -161389,7 +161576,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "預期主人及醫生數日前俱齋戒沐浴易瀚濯及新潔衣巾履襪#易瀚濯暫讀",
+              "text": "預期主人及醫生數日前俱齋戒沐浴易瀚濯及新潔衣巾履襪",
               "marks": [
                 {
                   "after": 10,
@@ -161416,7 +161603,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "易瀚濯暫讀"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -161603,7 +161795,7 @@
             {
               "id": "R05",
               "kind": "body",
-              "text": "治一切飲食藥毒蟲毒瘴氣惡菌河豚死牛馬駝蠃等諸毒並用#駝後一字形待核",
+              "text": "治一切飲食藥毒蟲毒瘴氣惡菌河豚死牛馬駝蠃等諸毒並用",
               "marks": [
                 {
                   "after": 23,
@@ -161614,7 +161806,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "駝後一字形待核"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -163312,7 +163509,7 @@
             {
               "id": "R07",
               "kind": "heading",
-              "text": "羽澤散#首字疑作羽",
+              "text": "羽澤散",
               "marks": [
                 {
                   "after": 3,
@@ -163323,7 +163520,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字疑作羽"
+                }
+              ]
             },
             {
               "id": "R08",
@@ -163722,7 +163924,7 @@
             {
               "id": "R06",
               "kind": "heading",
-              "text": "蛟蚧散#蛟蚧兩字待核",
+              "text": "蛟蚧散",
               "marks": [
                 {
                   "after": 3,
@@ -163733,7 +163935,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "蛟蚧兩字待核"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -164800,7 +165007,7 @@
             {
               "id": "R09",
               "kind": "body",
-              "text": "服後側臥覺痛定回生神功浩大不可億度再看症加減在背俞#憶原刻似億",
+              "text": "服後側臥覺痛定回生神功浩大不可億度再看症加減在背俞",
               "marks": [
                 {
                   "after": 9,
@@ -164827,7 +165034,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "憶原刻似億"
+                }
+              ]
             }
           ],
           "observations": [
@@ -165328,7 +165540,7 @@
             {
               "id": "R06",
               "kind": "heading",
-              "text": "二仙散#賓字待核",
+              "text": "二仙散",
               "marks": [
                 {
                   "after": 3,
@@ -165339,7 +165551,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "賓字待核"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -166234,7 +166451,7 @@
             {
               "id": "R09",
               "kind": "heading",
-              "text": "黃芷湯#方頭有損",
+              "text": "黃芷湯",
               "marks": [
                 {
                   "after": 3,
@@ -166245,7 +166462,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "方頭有損"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -166275,7 +166497,7 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "右剉一劑水煎露一宿次早空心溫服至午後肚痛未成者自□□#尾字淡印",
+              "text": "右剉一劑水煎露一宿次早空心溫服至午後肚痛未成者自□□",
               "marks": [
                 {
                   "after": 4,
@@ -166318,6 +166540,10 @@
                 {
                   "after": 25,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "尾字淡印"
                 }
               ]
             },
@@ -167391,7 +167617,7 @@
             {
               "id": "L07",
               "kind": "body",
-              "text": "桃枝烏梅白礬胡椒花椒#即寸字形待核",
+              "text": "桃枝烏梅白礬胡椒花椒",
               "marks": [
                 {
                   "after": 2,
@@ -167418,7 +167644,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "即寸字形待核"
+                }
+              ]
             },
             {
               "id": "L08",
@@ -167888,7 +168119,7 @@
             {
               "id": "R05",
               "kind": "body",
-              "text": "右末用茶調擦患處衂血不止水和塗後項上能斷血竅#末字暫讀為竅",
+              "text": "右末用茶調擦患處衂血不止水和塗後項上能斷血竅",
               "marks": [
                 {
                   "after": 2,
@@ -167939,7 +168170,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末字暫讀為竅"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -168657,7 +168893,7 @@
             {
               "id": "R09",
               "kind": "heading",
-              "text": "金鰲散#厚修紙遮題下行，且鰲待核",
+              "text": "金鰲散",
               "marks": [
                 {
                   "after": 3,
@@ -168668,7 +168904,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "厚修紙遮題下行，且鰲待核"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -169006,9 +169247,14 @@
             {
               "id": "R09",
               "kind": "heading",
-              "text": "接骨神丹#首字原框污損，依殘畫暫讀",
+              "text": "接骨神丹",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "首字原框污損，依殘畫暫讀"
+                }
+              ]
             },
             {
               "id": "R10",
@@ -169573,7 +169819,7 @@
             {
               "id": "R06",
               "kind": "heading",
-              "text": "清烟膏#震字待核",
+              "text": "清烟膏",
               "marks": [
                 {
                   "after": 3,
@@ -169584,7 +169830,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "震字待核"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -170488,7 +170739,7 @@
             {
               "id": "R10",
               "kind": "body",
-              "text": "凡治婦人先須理氣然後調經氣順經□□無疾矣故以此方主之#底欄有重疊墨團，兩字不補",
+              "text": "凡治婦人先須理氣然後調經氣順經□□無疾矣故以此方主之",
               "marks": [
                 {
                   "after": 4,
@@ -170539,6 +170790,10 @@
                 {
                   "after": 16,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "底欄有重疊墨團，兩字不補"
                 }
               ]
             }
@@ -171593,7 +171848,7 @@
             {
               "id": "R07",
               "kind": "heading",
-              "text": "溫經補益湯#魚頭髓待核",
+              "text": "溫經補益湯",
               "marks": [
                 {
                   "after": 5,
@@ -171604,7 +171859,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "魚頭髓待核"
+                }
+              ]
             },
             {
               "id": "R08",
@@ -173927,7 +174187,7 @@
             {
               "id": "R09",
               "kind": "heading",
-              "text": "清肌百合湯#呵字待核",
+              "text": "清肌百合湯",
               "marks": [
                 {
                   "after": 5,
@@ -173938,7 +174198,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "呵字待核"
+                }
+              ]
             }
           ],
           "observations": [
@@ -173952,7 +174217,7 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "百合川芎當歸白芍生地枯獨#枯獨末位模糊，跨欄",
+              "text": "百合川芎當歸白芍生地枯獨",
               "marks": [
                 {
                   "after": 2,
@@ -173971,7 +174236,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "枯獨末位模糊，跨欄"
+                }
+              ]
             },
             {
               "id": "L02",
@@ -175450,7 +175720,7 @@
             {
               "id": "R06",
               "kind": "heading",
-              "text": "通經豁血湯#豁依圖暫讀",
+              "text": "通經豁血湯",
               "marks": [
                 {
                   "after": 5,
@@ -175461,7 +175731,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "豁依圖暫讀"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -176371,7 +176646,7 @@
             {
               "id": "R08",
               "kind": "heading",
-              "text": "太極丸#小注中央形誤可能，照圖暫讀",
+              "text": "太極丸",
               "marks": [
                 {
                   "after": 3,
@@ -176382,7 +176657,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "小注中央形誤可能，照圖暫讀"
+                }
+              ]
             },
             {
               "id": "R09",
@@ -177225,7 +177505,7 @@
             {
               "id": "L09",
               "kind": "heading",
-              "text": "丁香膠艾湯#便厚盞原字待核",
+              "text": "丁香膠艾湯",
               "marks": [
                 {
                   "after": 5,
@@ -177236,7 +177516,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "便厚盞原字待核"
+                }
+              ]
             },
             {
               "id": "L10",
@@ -177340,7 +177625,7 @@
             {
               "id": "R04",
               "kind": "heading",
-              "text": "加減五積散#滋任待核",
+              "text": "加減五積散",
               "marks": [
                 {
                   "after": 5,
@@ -177351,7 +177636,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "滋任待核"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -178179,7 +178469,7 @@
             {
               "id": "L10",
               "kind": "body",
-              "text": "氣滲入膀胱致流白沸白濃白浆或紅白相兼種種不同脾藏之物#白沸暫讀",
+              "text": "氣滲入膀胱致流白沸白濃白浆或紅白相兼種種不同脾藏之物",
               "marks": [
                 {
                   "after": 5,
@@ -178214,7 +178504,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "白沸暫讀"
+                }
+              ]
             },
             {
               "id": "L11",
@@ -178623,7 +178918,7 @@
             {
               "id": "L02",
               "kind": "heading",
-              "text": "加味溫元散#署名前兩字待核",
+              "text": "加味溫元散",
               "marks": [
                 {
                   "after": 5,
@@ -178634,7 +178929,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "署名前兩字待核"
+                }
+              ]
             },
             {
               "id": "L03",
@@ -178845,7 +179145,7 @@
             {
               "id": "R04",
               "kind": "body",
-              "text": "止加黃芪酸棗仁各五分咳嗽加杏仁五米子半夏各四分#米疑味，依圖待核",
+              "text": "止加黃芪酸棗仁各五分咳嗽加杏仁五米子半夏各四分",
               "marks": [
                 {
                   "after": 1,
@@ -178888,7 +179188,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "米疑味，依圖待核"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -180269,7 +180574,7 @@
             {
               "id": "R10",
               "kind": "body",
-              "text": "子宮開當受精結胎之候妙合太和之時過此佳期子宮開而不#宮開欄上有紙補，開待核",
+              "text": "子宮開當受精結胎之候妙合太和之時過此佳期子宮開而不",
               "marks": [
                 {
                   "after": 3,
@@ -180304,7 +180609,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "宮開欄上有紙補，開待核"
+                }
+              ]
             }
           ],
           "observations": [
@@ -180889,7 +181199,7 @@
             {
               "id": "R05",
               "kind": "heading",
-              "text": "種玉調榮湯#末短句待核",
+              "text": "種玉調榮湯",
               "marks": [
                 {
                   "after": 5,
@@ -180900,7 +181210,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末短句待核"
+                }
+              ]
             },
             {
               "id": "R06",
@@ -181074,7 +181389,7 @@
             {
               "id": "L02",
               "kind": "heading",
-              "text": "先天歸乙湯#先字上部輕漫",
+              "text": "先天歸乙湯",
               "marks": [
                 {
                   "after": 5,
@@ -181085,7 +181400,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "先字上部輕漫"
+                }
+              ]
             },
             {
               "id": "L03",
@@ -182035,7 +182355,7 @@
             {
               "id": "R04",
               "kind": "body",
-              "text": "三服早寅時中午時晚酉時面東吞壬子日服起有孕婦人忌之#末幾字磨損",
+              "text": "三服早寅時中午時晚酉時面東吞壬子日服起有孕婦人忌之",
               "marks": [
                 {
                   "after": 2,
@@ -182062,7 +182382,12 @@
                   "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "末幾字磨損"
+                }
+              ]
             },
             {
               "id": "R05",
@@ -182923,26 +183248,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#首欄有紙破複「妊」形可能從女辰旁",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 17,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "首欄有紙破。複「妊」形可能從女辰旁。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -183739,18 +184052,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#安胎和氣飲小注紙缺",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "安胎和氣飲小注紙缺。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -184445,18 +184754,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「痛」後墨塞",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「痛」後墨塞。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -185136,26 +185441,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#首欄「兩肴」字待覆末欄靠欄破損",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 16,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "首欄「兩肴」字待覆。末欄靠欄破損。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -185861,18 +186154,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#右面末端左下缺角",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "右面末端左下缺角。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -186828,18 +187117,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「盧」似原形",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「盧」似原形。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -188231,18 +188516,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#有數處蟲洞",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "有數處蟲洞。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -188639,18 +188920,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「挨欺」「貝母皮」「鱉棊」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 15,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「挨欺」「貝母皮」「鱉棊」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -190077,18 +190354,14 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "#卷終首部破損，似「萬」",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 12,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "卷終首部破損，似「萬」。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -190833,7 +191106,7 @@
             {
               "id": "R06",
               "kind": "body",
-              "text": "太陽上羌活下黃栢#「手少陽」據圖保留，不作「手小腸」",
+              "text": "太陽上羌活下黃栢",
               "marks": [
                 {
                   "after": 2,
@@ -190842,17 +191115,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 26,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「手少陽」據圖保留，不作「手小腸」。"
+                }
+              ]
             },
             {
               "id": "R07",
@@ -191178,18 +191448,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「蜣斑」首字形似蜣",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「蜣斑」首字形似蜣。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -191390,18 +191656,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#末字疑「福」",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "末字疑「福」。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -191682,26 +191944,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#白木蒼木依字形",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 3,
-                  "kind": "source-stop",
-                  "form": "墨斜點",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                },
-                {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "白木、蒼木依字形。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -191962,18 +192212,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「膝裏」「月服」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「膝裏」「月服」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -192238,18 +192484,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「晚日」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「晚日」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -192786,18 +193028,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#末「囚」「鬱」待考",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "末「囚」「鬱」待考。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -193350,18 +193588,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#首字「薄」不明",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "首字「薄」不明。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -193630,18 +193864,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「醋」「禱」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「醋」「禱」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -193906,18 +194136,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「愆」「圭」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「愆」「圭」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -194454,18 +194680,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「顓」「癇」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「顓」「癇」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -195541,18 +195763,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「引蔥」「治利」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「引蔥」「治利」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -196073,18 +196291,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「痺足」「逮」「雄」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 13,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「痺足」「逮」「雄」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -196641,18 +196855,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「豈三朝」依圖存疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「豈三朝」依圖存疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -197699,18 +197909,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「搃」讀疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「搃」讀疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -198231,18 +198437,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「石草」「惟競」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「石草」「惟競」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -198503,18 +198705,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「都聳」「捉影」「激胃」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 15,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「都聳」「捉影」「激胃」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -198779,18 +198977,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「萆麻」形待考",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「萆麻」形待考。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -199051,18 +199245,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「雀瓢」「方木」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「雀瓢」「方木」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -199866,18 +200056,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#末欄「癮」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "末欄「癮」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -200414,18 +200600,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#末欄「羨」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "末欄「羨」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -201510,18 +201692,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「曉」「蘖核」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「曉」「蘖核」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -201790,18 +201968,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「第」「母」「酥」「游」依形存讀",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 17,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「第」「母」「酥」「游」依形存讀。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -202066,18 +202240,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「痔中」「禆」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「痔中」「禆」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -202338,18 +202508,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「存」「憑」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「存」「憑」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -202635,18 +202801,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「料」「核」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「料」「核」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -202930,18 +203092,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#本面上端紙破，第三至六欄部分字遮去；「棟實」底本待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 27,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "本面上端紙破，第三至六欄部分字遮去；「棟實」底本待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -203472,18 +203630,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「牆療」末字擦損，「膿疔」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 15,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「牆療」末字擦損，「膿疔」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -203756,18 +203910,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「沒石子」留原形，或沒食子",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 14,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「沒石子」留原形，或沒食子。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -204020,18 +204170,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「車薢」「癰節」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「車薢」「癰節」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -204296,18 +204442,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「塗脾」「瘡官」「紅菱白蘋」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 17,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「塗脾」「瘡官」「紅菱白蘋」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -204836,18 +204978,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「蒪」「月見」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「蒪」「月見」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -205400,18 +205538,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「令醒」「虫蜥」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「令醒」「虫蜥」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -205940,18 +206074,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「簽占」「頓年」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「簽占」「頓年」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -206228,18 +206358,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「穀」「饑饉餓」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「穀」「饑饉餓」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -206504,18 +206630,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「世緣」「稱病」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「世緣」「稱病」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -207052,18 +207174,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「厭毒」「會」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「厭毒」「會」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -207324,18 +207442,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「熟」「蘖」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 8,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「熟」「蘖」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -207608,18 +207722,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「牛亦剥」「耳癰瘧閉」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 13,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「牛亦剥」「耳癰瘧閉」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -207880,18 +207990,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「痔典」「飲瘡」「白糟」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 14,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「痔典」「飲瘡」「白糟」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -208161,18 +208267,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「裏豪」存疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 7,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「裏豪」存疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -208430,18 +208532,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「聊珠」「鑼墨」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「聊珠」「鑼墨」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -208708,18 +208806,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「未」「潰濫」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「未」「潰濫」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -208988,18 +209082,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「花蕊」蕊字形待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「花蕊」蕊字形待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -209512,18 +209602,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#小註「六十七味」從底本，未以實際總項數覆算",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 22,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "小註「六十七味」從底本，未以實際總項數覆算。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -209788,18 +209874,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「芬氣」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「芬氣」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -210352,18 +210434,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「渾清」「鵮」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「渾清」「鵮」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -210624,18 +210702,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「止」「癃」「蜜」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 12,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「止」「癃」「蜜」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -210900,18 +210974,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「纏疾」「藏」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「纏疾」「藏」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -211172,18 +211242,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「蛭虫」「斑貓」照字形候選",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 14,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「蛭虫」「斑貓」照字形候選。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -211456,18 +211522,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「搗傳」「猯」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 9,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「搗傳」「猯」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -211996,18 +212058,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「囊筋」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「囊筋」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -212528,18 +212586,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「成就是」從圖待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「成就是」從圖待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -212808,18 +212862,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「石首」「滲」候補",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 10,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「石首」「滲」候補。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -213092,18 +213142,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#「錢鏨」看不清；「砒害」從字形",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 16,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「錢鏨」看不清；「砒害」從字形。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -213348,18 +213394,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「傅肥」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 6,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「傅肥」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -213760,18 +213802,14 @@
             {
               "id": "R11",
               "kind": "body",
-              "text": "#原文「人見左」「要自」「爰俟」有待辨",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 19,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "原文「人見左」「要自」「爰俟」有待辨。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -214032,18 +214070,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「憎慾」「愜」「慪悒鄙澁」待核",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 16,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「憎慾」「愜」「慪悒鄙澁」待核。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -215240,18 +215274,14 @@
             {
               "id": "L12",
               "kind": "body",
-              "text": "#「保病」「念」「拔戒」「推直引曲」疑",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 19,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「保病」「念」「拔戒」「推直引曲」疑。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
@@ -216126,18 +216156,14 @@
             {
               "id": "R12",
               "kind": "body",
-              "text": "#「妓背」及末欄貼紙邊字待覆",
-              "marks": [
+              "text": "",
+              "marks": [],
+              "uncertainties": [
                 {
-                  "after": 14,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
+                  "after": null,
+                  "reason": "「妓背」及末欄貼紙邊字待覆。"
                 }
-              ],
-              "uncertainties": []
+              ]
             }
           ],
           "observations": [
